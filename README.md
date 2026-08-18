@@ -32,5 +32,5 @@ Passionate Cloud & DevOps Engineer focused on designing and deploying resilient,
 
 ### 📫 Connect with Me
 
-* **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-* **Email:** your.email@example.com
+* **LinkedIn:** [linkedin.com/in/eli-haimov-4228063b8](https://www.linkedin.com/in/eli-haimov-4228063b8)
+* **Email:** [tgbbb43@gmail.com](mailto:tgbbb43@gmail.com)
